@@ -61,3 +61,45 @@ btnExibir.addEventListener('click', (evt) => {
         contFrase++
     }
 })
+
+//COLEÇÃO DE DADOS - ARRAY
+transporte = ['Bicicleta', 'Carro', 'Moto', 'Ônibus', 'Avião', 'Tototo']
+
+for(i = 0; i < transporte.length; i++){
+    console.log(transporte[i])
+}
+
+//FOR IN
+const divForin = document.querySelector('#div-forin')
+
+for(let pos in transporte){
+    console.log(transporte[pos])
+    divForin.innerHTML += `${transporte[pos]} <br>`
+}
+
+//FOR OF 
+const divForOf = document.querySelector('div-forof')
+
+for(let elem of transporte){
+    divForOf.innerHTML += `${elem} <br>`
+}
+
+//COLEÇÃO DE PESSOAS - ARRAY DE OBJETO
+const pessoas = [
+    {nome: 'Maria', idade: 18, renda: 15000},
+    {nome: 'Josefina', idade: 23, renda: 1800},
+    {nome: 'Chicó', idade: 32, renda: 1.50},
+    {nome: 'João Grilo', idade: 34, renda: 2.20}
+] 
+
+for(let indiceObjeto in pessoas){
+    console.log(pessoas[indiceObjPessoa].nome, pessoas[indiceObjPessoa].idade, pessoas[indiceObjPessoa].renda)
+}
+
+console.log ('---------LISTA POR FOR OF --------')
+for(let pessoa of pessoas){
+    console.log(pessoa.nome, pessoa.idade, pessoa.renda)
+}
+
+//FOREACH
+const divForeach = document.querySelector('#div-foreach')
